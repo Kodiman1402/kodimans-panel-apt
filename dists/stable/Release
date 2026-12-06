@@ -1,0 +1,12 @@
+Origin: Kodimans Server Panel
+Label: Kodimans Server Panel
+Suite: stable
+Codename: stable
+Date: Sun, 06 Dec 2026 10:23:54 UTC
+Architectures: amd64
+Components: main
+Description: Kodimans Server Panel - Debian repository
+Acquire-By-Hash: no
+SHA256:
+ 1446f2df676a311d09670d221e3c6a844b13ea40051210649b3bfa509404d99f            36237 main/binary-amd64/Packages
+ 253289982cc8d9122f9c1541bed6672b959dae050f00c199820d6de459738695             3900 main/binary-amd64/Packages.gz
